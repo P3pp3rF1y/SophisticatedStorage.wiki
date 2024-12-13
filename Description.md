@@ -6,7 +6,8 @@ The mod also includes Limited Barrels, designed for efficient mass storage. Thes
 
 ### Barrels
 Barrels are available in all vanilla wood variants and can be upgraded through multiple tiers: copper, iron, gold, diamond, and netherite. Each tier increases their inventory capacity and the number of available upgrade slots.
-![Barrel wood variants and tiers](https://cdn.modrinth.com/data/cached_images/20cae62eafdcf35f4e0b3f4b8f63bf751b09eadc.png)
+
+![Barrel wood variants and tiers](https://github.com/user-attachments/assets/62c209b1-e4d3-4a1a-bc24-9366056a2aff)
 ### Limited Barrels
 Limited Barrels are similar to regular barrels but offer only 1 to 4 slots. They feature an increased base stack size, which grows larger as the barrel is upgraded to higher tiers. Unlike other storage blocks, higher tiers for Limited Barrels increase stack size capacity instead of adding more slots. Players can interact with them by right-clicking or left-clicking the item displayed on the front to store or retrieve stacks (holding sneak for full stacks).
 ![Limited barrel variants and tiers](https://cdn.modrinth.com/data/cached_images/dc2f897c0598247e7a71efbc939845f4c2c83735.png)
