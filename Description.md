@@ -1,26 +1,26 @@
 Sophisticated Storage introduces multiple tiers of Barrels, Chests, and Shulker Boxes, offering extensive customization and functionality. Barrels and chests are available in all vanilla wood variants. Storage blocks can also be personalized by applying two colors, and barrels can be further customized by using materials from other blocks to change their appearance. Additionally, a wide range of upgrades is available to enhance and expand their functionality.
 The mod also includes Limited Barrels, designed for efficient mass storage. These barrels offer 1 to 4 slots for items, with increased stack size limits that grow even larger as the barrel's tier is upgraded.
-![Sophisticated Storage Banner](https://github.com/user-attachments/assets/e18f082f-8769-46b4-8029-defd715a35db)
+![Sophisticated Storage Banner](https://github.com/user-attachments/assets/390c3fe6-960f-42ab-853e-566e8608f4a2)
 ## Storage block types
 
 ### Barrels
 Barrels are available in all vanilla wood variants and can be upgraded through multiple tiers: copper, iron, gold, diamond, and netherite. Each tier increases their inventory capacity and the number of available upgrade slots.
-![Barrel wood variants and tiers](https://github.com/user-attachments/assets/62c209b1-e4d3-4a1a-bc24-9366056a2aff)
+![Barrel wood variants and tiers](https://github.com/user-attachments/assets/558e49fe-b4b4-491d-bf82-d44bac995f1d)
 ### Limited Barrels
 Limited Barrels are similar to regular barrels but offer only 1 to 4 slots. They feature an increased base stack size, which grows larger as the barrel is upgraded to higher tiers. Unlike other storage blocks, higher tiers for Limited Barrels increase stack size capacity instead of adding more slots. Players can interact with them by right-clicking or left-clicking the item displayed on the front to store or retrieve stacks (holding sneak for full stacks).
-![Limited barrel variants and tiers](https://github.com/user-attachments/assets/7ea16b99-186b-4c21-9c1f-4193f16f6c8d)
+![Limited barrel variants and tiers](https://github.com/user-attachments/assets/4c04dadc-131e-4707-869d-eec234e6a5fc)
 ### Chests
 Chests, like barrels, can be upgraded through multiple tiers: copper, iron, gold, diamond, and netherite. Each tier increases the number of inventory slots and available upgrade slots, providing greater storage capacity and functionality as you progress.
-![Chest wood variants and tiers](https://github.com/user-attachments/assets/d7b841ae-207c-46e5-9637-cc906c9539bc)
+![Chest wood variants and tiers](https://github.com/user-attachments/assets/fa8ec5e0-c210-4491-a99b-137a945bd63d)
 ### Shulker Boxes
 Shulker Boxes can be upgraded through tiers: copper, iron, gold, diamond, and netherite. Each tier increases their inventory capacity and available upgrade slots, making them even more versatile for on-the-go storage. Shulker Boxes allow players to "stash" items directly into them by simply right-clicking the box with the item while it’s in their inventory, offering seamless and convenient item management.
-![Shulker box tiers](https://github.com/user-attachments/assets/b505451e-2873-4e22-9ed7-80ebd6a36b42)
+![Shulker box tiers](https://github.com/user-attachments/assets/e9dacf08-2a71-4fca-8893-65880c615f24)
 ## Storage block decoration
-![Decorated blocks](https://github.com/user-attachments/assets/bd88a274-6036-4697-893d-9fe27757d4f9)
+![Decorated blocks](https://github.com/user-attachments/assets/4c0e3d31-0443-4ecf-9c0b-9f8b39d38aee)
 Barrels, Chests, and Shulker Boxes can be customized with main and accent colors for a personalized touch. In addition to colors, materials from other blocks can be applied to Barrels for further customization.
 Main and accent materials can be applied separately to the top, bottom, and sides of the barrel. For higher-tier Limited Barrels (II, III, IV), the top inner accent material can also be customized independently, allowing for even greater design flexibility.
 ### Decoration Table and Paintbrush
-![Decoration table and paintbrush](https://github.com/user-attachments/assets/b42ef0d2-737d-4e7d-8c65-617046825030)
+![Decoration table and paintbrush](https://github.com/user-attachments/assets/dd4c2612-da2e-4cd4-acf4-b34609520b6b)
 #### Decoration Table
 The Decoration Table is used to apply colors and materials to storage blocks.
 - You can select two colors in its GUI and apply them to a storage block placed in the "crafting" slot.
@@ -62,7 +62,7 @@ Materials can be applied to barrels by placing the barrel in the crafting table 
 
 
 ## Controller and related blocks
-![Storage controller and related](https://github.com/user-attachments/assets/f80f4f86-6510-4ca9-a1bd-ad2ae5ab735b)
+![Storage controller and related](https://github.com/user-attachments/assets/bf5cd24a-8542-4ff0-9fa4-084463ef623e)
 ### Controller
 
 The Controller allows players to manage multiple storage blocks as if they were part of a single, unified storage multiblock.
@@ -92,15 +92,15 @@ The Storage Link allows players to connect storage blocks that are not directly 
 
 The Storage Tool performs various functions, including linking, locking, and toggling the visibility of storage block properties such as locks, counts, tiers, upgrades, and more.
 
-- **General Functionality**:
+**General Functionality**:
   - The Storage Tool can operate on individual storage blocks or on all storage blocks connected to a Controller:
     - Right-clicking a storage block applies the action to that block only.
     - Right-clicking a Controller applies the action to all connected storage blocks.
   
-- **Switching Modes**:
+**Switching Modes**:
   - Use Sneak + Scroll Wheel to switch between the Storage Tool's modes.
 
-- **Modes**:
+**Modes**:
   - Linking:
     - Right-click the Controller to start linking.
     - Then, right-click storage blocks or Storage Links to connect them to the Controller.
@@ -115,25 +115,25 @@ The Storage Tool performs various functions, including linking, locking, and tog
     - Tiers: Toggles the visibility of storage block tiers, allowing higher-tier blocks to appear as base-tier blocks.
     - Upgrades: Toggles the visibility of upgrades in a storage block’s upgrade slots.
 
-- **Passive Display**:
+**Passive Display**:
   - When the Storage Tool is held, it reveals hidden properties of storage blocks, such as locks, item counts (for Limited Barrels), tiers, fill levels, and upgrades (including empty upgrade slots).
 
 ### Storage IO Blocks
 
 There are three blocks that, when added to the Controller multiblock, allow interaction with its contents:
 
-- **Storage Input**:
+**Storage Input**:
   - Allows items to be inserted into the multiblock but does not allow listing or extracting items.
   - It features a single slot for insertion, offering significant performance benefits - significantly reduces number of slot iterations pipes have to do especially when the multiblock is nearly full.
 
-- **Storage Output**:
+**Storage Output**:
   - Allows items to be extracted from the multiblock but does not allow insertion
 
-- **Storage I/O**:
+**Storage I/O**:
   - Supports both inserting and extracting items, providing a versatile option for connections
   - Useful for setups where it’s more convenient to connect pipes to the I/O block rather than directly to the Controller
 
-- **Special Behavior**:
+**Special Behavior**:
   - Storage IO blocks do not link to adjacent storage blocks as regular storage blocks would. If an adjacent storage block isn’t connected to the multiblock in any other way, it remains separate.
   - This behavior makes IO blocks ideal for specialized setups, such as for example a drop-off chest:
     - Place a chest with a hopper upgrade next to a Storage Input block.
