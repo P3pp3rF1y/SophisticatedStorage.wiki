@@ -1,16 +1,14 @@
 Sophisticated Storage introduces multiple tiers of Barrels, Chests, and Shulker Boxes, offering extensive customization and functionality. Barrels and chests are available in all vanilla wood variants. Storage blocks can also be personalized by applying two colors, and barrels can be further customized by using materials from other blocks to change their appearance. Additionally, a wide range of upgrades is available to enhance and expand their functionality.
 The mod also includes Limited Barrels, designed for efficient mass storage. These barrels offer 1 to 4 slots for items, with increased stack size limits that grow even larger as the barrel's tier is upgraded.
-
 ![Sophisticated Storage Banner](https://github.com/user-attachments/assets/e18f082f-8769-46b4-8029-defd715a35db)
 ## Storage block types
 
 ### Barrels
 Barrels are available in all vanilla wood variants and can be upgraded through multiple tiers: copper, iron, gold, diamond, and netherite. Each tier increases their inventory capacity and the number of available upgrade slots.
-
 ![Barrel wood variants and tiers](https://github.com/user-attachments/assets/62c209b1-e4d3-4a1a-bc24-9366056a2aff)
 ### Limited Barrels
 Limited Barrels are similar to regular barrels but offer only 1 to 4 slots. They feature an increased base stack size, which grows larger as the barrel is upgraded to higher tiers. Unlike other storage blocks, higher tiers for Limited Barrels increase stack size capacity instead of adding more slots. Players can interact with them by right-clicking or left-clicking the item displayed on the front to store or retrieve stacks (holding sneak for full stacks).
-![Limited barrel variants and tiers](https://cdn.modrinth.com/data/cached_images/dc2f897c0598247e7a71efbc939845f4c2c83735.png)
+![Limited barrel variants and tiers](https://github.com/user-attachments/assets/7ea16b99-186b-4c21-9c1f-4193f16f6c8d)
 ### Chests
 Chests, like barrels, can be upgraded through multiple tiers: copper, iron, gold, diamond, and netherite. Each tier increases the number of inventory slots and available upgrade slots, providing greater storage capacity and functionality as you progress.
 ![Chest wood variants and tiers](https://cdn.modrinth.com/data/cached_images/dc333bdcdda1c7431581ef1202e97395b9923920.png)
