@@ -14,13 +14,13 @@ Chests, like barrels, can be upgraded through multiple tiers: copper, iron, gold
 ![Chest wood variants and tiers](https://github.com/user-attachments/assets/d7b841ae-207c-46e5-9637-cc906c9539bc)
 ### Shulker Boxes
 Shulker Boxes can be upgraded through tiers: copper, iron, gold, diamond, and netherite. Each tier increases their inventory capacity and available upgrade slots, making them even more versatile for on-the-go storage. Shulker Boxes allow players to "stash" items directly into them by simply right-clicking the box with the item while it’s in their inventory, offering seamless and convenient item management.
-![Shulker box tiers](https://cdn.modrinth.com/data/cached_images/a790c77fa07777361cd6fde4aaf0cd79bad67eb4.png)
+![Shulker box tiers](https://github.com/user-attachments/assets/b505451e-2873-4e22-9ed7-80ebd6a36b42)
 ## Storage block decoration
-![Decorated blocks](https://cdn.modrinth.com/data/cached_images/86265e37848c3152c21bd7217ae45a827792c107.png)
+![Decorated blocks](https://github.com/user-attachments/assets/bd88a274-6036-4697-893d-9fe27757d4f9)
 Barrels, Chests, and Shulker Boxes can be customized with main and accent colors for a personalized touch. In addition to colors, materials from other blocks can be applied to Barrels for further customization.
 Main and accent materials can be applied separately to the top, bottom, and sides of the barrel. For higher-tier Limited Barrels (II, III, IV), the top inner accent material can also be customized independently, allowing for even greater design flexibility.
 ### Decoration Table and Paintbrush
-![Decoration table and paintbrush](https://cdn.modrinth.com/data/cached_images/5acbbf9f422b546b4998f5ea70e73571f7a81569.png)
+![Decoration table and paintbrush](https://github.com/user-attachments/assets/b42ef0d2-737d-4e7d-8c65-617046825030)
 #### Decoration Table
 The Decoration Table is used to apply colors and materials to storage blocks.
 - You can select two colors in its GUI and apply them to a storage block placed in the "crafting" slot.
@@ -62,7 +62,7 @@ Materials can be applied to barrels by placing the barrel in the crafting table 
 
 
 ## Controller and related blocks
-![Storage controller and related](https://cdn.modrinth.com/data/cached_images/d2d97b2ae71d149c46033999b2c4b7936029a32c.png)
+![Storage controller and related](https://github.com/user-attachments/assets/f80f4f86-6510-4ca9-a1bd-ad2ae5ab735b)
 ### Controller
 
 The Controller allows players to manage multiple storage blocks as if they were part of a single, unified storage multiblock.
