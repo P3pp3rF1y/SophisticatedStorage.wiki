@@ -162,7 +162,6 @@ Variant of pickup that teleports items around the storage block directly into it
 - Regular upgrade can only filter by item and has 9 filter slots
 - Advanced one has bigger magnet range more filtering options - match by item/mod/tags, match nbt, match damage and 16 slots that can be used to filter
 ### Filter Upgrade
-![Advanced filter upgrade](https://cdn.modrinth.com/data/cached_images/a34491513afd646e9b0d1f2c06e8c1053db95868.png)
 Can be used to limit what can be piped into / out of storage block
 
 - Regular upgrade can only filter by item and has 9 filter slots
@@ -234,7 +233,7 @@ Automatically pushes pulls items similar to how vanilla hopper would do this
 - Basic pulls from the top, pushes to the bottom
 - Advanced can be configured to pull from any side and push to any side
 
-#### Configuration
+## Configuration
 
 There is a lot of things you can change through mod's config
 
