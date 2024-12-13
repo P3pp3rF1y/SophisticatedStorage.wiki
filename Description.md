@@ -11,7 +11,7 @@ Limited Barrels are similar to regular barrels but offer only 1 to 4 slots. They
 ![Limited barrel variants and tiers](https://github.com/user-attachments/assets/7ea16b99-186b-4c21-9c1f-4193f16f6c8d)
 ### Chests
 Chests, like barrels, can be upgraded through multiple tiers: copper, iron, gold, diamond, and netherite. Each tier increases the number of inventory slots and available upgrade slots, providing greater storage capacity and functionality as you progress.
-![Chest wood variants and tiers](https://cdn.modrinth.com/data/cached_images/dc333bdcdda1c7431581ef1202e97395b9923920.png)
+![Chest wood variants and tiers](https://github.com/user-attachments/assets/d7b841ae-207c-46e5-9637-cc906c9539bc)
 ### Shulker Boxes
 Shulker Boxes can be upgraded through tiers: copper, iron, gold, diamond, and netherite. Each tier increases their inventory capacity and available upgrade slots, making them even more versatile for on-the-go storage. Shulker Boxes allow players to "stash" items directly into them by simply right-clicking the box with the item while it’s in their inventory, offering seamless and convenient item management.
 ![Shulker box tiers](https://cdn.modrinth.com/data/cached_images/a790c77fa07777361cd6fde4aaf0cd79bad67eb4.png)
