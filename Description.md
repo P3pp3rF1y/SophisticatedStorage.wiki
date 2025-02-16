@@ -96,6 +96,7 @@ The Storage Tool performs various functions, including linking, locking, and tog
   - The Storage Tool can operate on individual storage blocks or on all storage blocks connected to a Controller:
     - Right-clicking a storage block applies the action to that block only.
     - Right-clicking a Controller applies the action to all connected storage blocks.
+
   
 **Switching Modes**:
   - Use Sneak + Scroll Wheel to switch between the Storage Tool's modes.
@@ -104,6 +105,7 @@ The Storage Tool performs various functions, including linking, locking, and tog
   - Linking:
     - Right-click the Controller to start linking.
     - Then, right-click storage blocks or Storage Links to connect them to the Controller.
+    - Sneak Right-clicking in the air clears the controller position from the tool and changes it into unlinking mode then right click on a linked storage to unlink it from its controller
   
   - Locking:
     - Locks a storage block to restrict item insertion via hoppers or pipes. When locked, only items matching the existing contents of the storage block can be inserted.
