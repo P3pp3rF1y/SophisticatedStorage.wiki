@@ -1,6 +1,6 @@
 Sophisticated Storage introduces multiple tiers of Barrels, Chests, and Shulker Boxes, offering extensive customization and functionality. Barrels and chests are available in all vanilla wood variants. Storage blocks can also be personalized by applying two colors, and barrels can be further customized by using materials from other blocks to change their appearance. Additionally, a wide range of upgrades is available to enhance and expand their functionality.
 The mod also includes Limited Barrels, designed for efficient mass storage. These barrels offer 1 to 4 slots for items, with increased stack size limits that grow even larger as the barrel's tier is upgraded.
-![Sophisticated Storage Banner](https://github.com/user-attachments/assets/390c3fe6-960f-42ab-853e-566e8608f4a2)
+![Sophisticated Storage Banner](https://github.com/user-attachments/assets/ba0d3b55-6200-4dcb-b71e-137cd814f711)
 ## Storage block types
 
 ### Barrels
