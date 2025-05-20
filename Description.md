@@ -200,7 +200,7 @@ Furnace in storage block which can also work automatically
 
 Crafting table in upgrade tab
 
-- Integration with crafting tweaks and mouse tweaks
+- Integration with crafting tweaks
 - Also has performance enhancements that make it faster in crafting than vanilla workbench
 ### Stonecutter Upgrade
 
